@@ -244,16 +244,16 @@ h2{margin:0;font-size:clamp(36px,6vw,64px);letter-spacing:-.045em;line-height:.9
 @media(max-width:760px){.stack-grid{grid-template-columns:1fr}}
 
 /* projects as folders */
-.folders{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
-.folder{position:relative;margin-top:26px}
+.folders{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.folder{position:relative;margin-top:26px;display:flex}
 .folder-tab{position:absolute;top:-25px;left:0;height:26px;min-width:46%;padding:6px 18px 0;border:1.5px solid var(--line);border-bottom:0;border-radius:14px 18px 0 0;background:var(--soft);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center}
-.folder-body{border:1.5px solid var(--line);border-radius:4px var(--radius) var(--radius) var(--radius);background:var(--paper);padding:30px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.folder-body{border:1.5px solid var(--line);border-radius:4px var(--radius) var(--radius) var(--radius);background:var(--paper);padding:30px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s;flex:1;display:flex;flex-direction:column}
 .folder:hover .folder-body{transform:translateY(-4px) rotate(-.3deg);box-shadow:8px 10px 0 var(--ink)}
 .folder-num{font-family:"IBM Plex Mono",monospace;color:var(--muted);font-size:12px;letter-spacing:.14em}
 .folder h3{margin:12px 0 12px;font-size:clamp(25px,3vw,33px);line-height:1.08;letter-spacing:-.035em}
-.folder .desc{color:var(--muted);line-height:1.65;margin:0;font-size:15.5px}
-.folder .pills{margin-top:20px}
-.folder-toggle{margin-top:24px;width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.folder .desc{color:var(--muted);line-height:1.65;margin:0;font-size:15.5px;flex:1}
+.folder .pills{margin-top:20px;margin-bottom:24px}
+.folder-toggle{margin-top:auto;width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
 .folder-toggle:hover{background:var(--ink);color:var(--bg)}
 .folder-toggle .plus{font-size:20px;line-height:1;transition:transform .3s}
 .folder.open .plus{transform:rotate(45deg)}
@@ -575,21 +575,6 @@ footer{margin-top:96px;background:#fff;overflow:hidden}
       </article>
       <article class="folder reveal">
         <div class="folder-tab">Project — 02</div>
-        <div class="folder-body">
-          <span class="folder-num">CONSOLE APPLICATION</span>
-          <h3>Student Record Management System</h3>
-          <p class="desc">A C# / .NET console application for managing student records with full CRUD operations — built to practise object-oriented programming and structured data handling.</p>
-          <div class="pills"><span class="pill">C#</span><span class="pill">.NET</span><span class="pill">CRUD</span><span class="pill">Console App</span></div>
-          <button type="button" class="folder-toggle" aria-expanded="false" data-project="Student Record Management System" aria-label="Open Student Record Management System folder">Open folder <span class="plus" aria-hidden="true">+</span></button>
-          <div class="folder-detail"><ul>
-            <li>Add, view, update and delete student records</li>
-            <li>Menu-driven console interface</li>
-            <li>OOP concepts — classes, objects and collections</li>
-          </ul></div>
-        </div>
-      </article>
-      <article class="folder reveal">
-        <div class="folder-tab">Project — 03</div>
         <div class="folder-body">
           <span class="folder-num">CONSOLE APPLICATION</span>
           <h3>Employee Record Management System</h3>
